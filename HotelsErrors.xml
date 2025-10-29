@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Hotel>
+<Hotel>
+<Name>Courtyard by Marriott Tempe Downtown</Name>
+<Phone>480-966-2800</Phone>
+<Phone>888-236-2427</Phone>
+<Address NearestAirport="Sky Harbor">
+<Number>601</Number>
+<Street>S Ash Ave</Street>
+<City>Tempe</City>
+<State>AZ</State>
+<Zip>85281</Zip>
+</Address>
+</Hotel>
+<Hotel Rating="4.1">
+<Name>Graduate Tempe</Name>
+<Phone>480-967-9431</Phone>
+<Address NearestAirport="Sky Harbor">
+<Number>225</Number>
+<Street>E Apache Blvd</Street>
+<City>Tempe</City>
+<State>AZ</State>
+<Zip>85281</Zip>
+</Address>
+</Hotel>
+
+<!-- Missing <Phone> (Hilton Garden Inn) -->
+<Hotel>
+<Name>Hilton Garden Inn Phoenix Tempe ASU Area</Name>
+<Address NearestAirport="Sky Harbor">
+<Number>2102</Number>
+<Street>E Rio Salado Pkwy</Street>
+<City>Tempe</City>
+<State>AZ</State>
+<Zip>85281</Zip>
+</Address>
+</Hotel>
+<!-- Duplicate <Name> (Omni) -->
+<Hotel>
+<Name>Omni Tempe Hotel at ASU</Name>
+<Name>Omni Tempe Hotel at ASU</Name>
+<Phone>602-794-8600</Phone>
+<Phone>800-843-6664</Phone>
+<Address NearestAirport="Sky Harbor">
+<Number>7</Number>
+<Street>E University Dr</Street>
+<City>Tempe</City>
+<State>AZ</State>
+<Zip>85281</Zip>
+</Address>
+</Hotel>
+<Hotel>
+<Name>Canopy by Hilton Tempe Downtown</Name>
+<Phone>480-590-3864</Phone>
+<Address NearestAirport="Sky Harbor">
+<Number>108</Number>
+<Street>E University Dr</Street>
+<City>Tempe</City>
+<State>AZ</State>
+<Zip>85281</Zip>
+</Address>
+</Hotel>
+
+<Hotel Rating="4.5">
+<Name>Residence Inn Tempe Downtown/University</Name>
+<Phone>480-967-2300</Phone>
+<Address NearestAirport="Sky Harbor">
+<Number>510</Number>
+<Street>S Forest Ave</Street>
+<City>Tempe</City>
+<State>AZ</State>
+<Zip>85281</Zip>
+</Address>
+</Hotel>
+<!-- Broken tag (deleted closing </Address>) -->
+<Hotel Rating="4.3">
+<Name>AC Hotel Phoenix Tempe/Downtown</Name>
+<Phone>480-642-6140</Phone>
+<Phone>888-236-2427</Phone>
+<Address NearestAirport="Sky Harbor">
+<Number>100</Number>
+<Street>E Rio Salado Pkwy</Street>
+<City>Tempe</City>
+<State>AZ</State>
+<Zip>85281</Zip>
+</Hotel>
+<Hotel Rating="4.2">
+<Name>Marriott Phoenix Resort Tempe at The Buttes</Name>
+<Phone>602-225-9000</Phone>
+<Address NearestAirport="Sky Harbor">
+<Number>2000</Number>
+<Street>W Westcourt Way</Street>
+<City>Tempe</City>
+<State>AZ</State>
+<Zip>85282</Zip>
+</Address>
+</Hotel>
+<!-- Missing <Name> (Hyatt Place) -->
+<Hotel Rating="4.4">
+<Phone>480-555-1200</Phone>
+<Address NearestAirport="Sky Harbor">
+<Number>1333</Number>
+<Street>S Mill Ave</Street>
+<City>Tempe</City>
+<State>AZ</State>
+<Zip>85281</Zip>
+</Address>
+</Hotel>
+<Hotel Rating="4.2">
+<Name>Westin</Name>
+<Phone>480-968-8885</Phone>
+<Phone>800-937-8461</Phone>
+<Address NearestAirport="Sky Harbor">
+<Number>11</Number>
+<Street>E 7th St</Street>
+<City>Tempe</City>
+<State>AZ</State>
+<Zip>85281</Zip>
+</Address>
+</Hotel>
+
+<Hotel>
+<Name>Moxy Phoenix Tempe/ASU Area</Name>
+<Phone>480-337-2850</Phone>
+<Address NearestAirport="Sky Harbor">
+<Number>1333</Number>
+<Street>S Rural Rd</Street>
+<City>Tempe</City>
+<State>AZ</State>
+<Zip>85281</Zip>
+</Address>
+</Hotel>
+</Hotels>
